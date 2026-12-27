@@ -23,7 +23,7 @@ Terraform atom that adds a single route entry (`aws_route`) to an existing route
 
 ```hcl
 module "default_route" {
-  source = "git::https://github.com/PlatformStackPulse/tf-atom-route-aws.git?ref=v1.0.0"
+  source = "git::https://github.com/PlatformStackPulse/tf-atom-route-aws.git?ref=v1.2.1"
 
   namespace = "eg"
   stage     = "prod"
